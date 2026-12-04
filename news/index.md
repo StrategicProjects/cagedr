@@ -2,6 +2,8 @@
 
 ## cagedr 0.1.0
 
+CRAN release: 2026-09-30
+
 Initial release.
 
 - [`caged_available()`](https://strategicprojects.github.io/cagedr/reference/caged_available.md)
